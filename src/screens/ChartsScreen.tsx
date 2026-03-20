@@ -45,17 +45,17 @@ export function ChartsScreen() {
 
       {/* Sparkline */}
       <SectionHeader title="Sparkline" />
-      <div className="flex items-center gap-6">
+      <div className="flex flex-wrap items-center gap-4">
         <div className="flex items-center gap-2">
-          <Sparkline data={sparkA} width={80} height={24} />
+          <Sparkline data={sparkA} width={70} height={24} />
           <span className="text-[13px] tracking-[-0.13px] text-positive">+12%</span>
         </div>
         <div className="flex items-center gap-2">
-          <Sparkline data={sparkB} width={80} height={24} color="var(--color-negative)" />
+          <Sparkline data={sparkB} width={70} height={24} color="var(--color-negative)" />
           <span className="text-[13px] tracking-[-0.13px] text-negative">-3%</span>
         </div>
         <div className="flex items-center gap-2">
-          <Sparkline data={sparkC} width={80} height={24} color="var(--color-text-dim)" />
+          <Sparkline data={sparkC} width={70} height={24} color="var(--color-text-dim)" />
           <span className="text-[13px] tracking-[-0.13px] text-text-dim">0%</span>
         </div>
       </div>

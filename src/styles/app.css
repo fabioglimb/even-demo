@@ -2,7 +2,8 @@
 @import "even-toolkit/web/theme-light.css";
 @import "even-toolkit/web/typography.css";
 @import "even-toolkit/web/utilities.css";
-@source "../../even-toolkit";
+@source "../../src";
+@source "../../../even-toolkit";
 
 @theme {
   --color-bg: var(--color-bg);
@@ -59,7 +60,7 @@ html, body {
 }
 
 #app {
-  @apply max-w-[393px] mx-auto h-dvh;
+  @apply max-w-[430px] mx-auto h-dvh;
 }
 
 .scrollbar-hide {
