@@ -89,9 +89,9 @@ const SCREENS: AppScreen[] = [
       ],
     }),
   },
-  // Even Kitchen — Recipe List (home mode)
+  // Even Kitchen — Recipe List (main mode)
   {
-    id: 'kitchen-list', label: 'Recipes', app: 'EvenKitchen', mode: 'home',
+    id: 'kitchen-list', label: 'Recipes', app: 'EvenKitchen', mode: 'main',
     items: ['Cacio e Pepe', 'French Omelette', 'Pan-Seared Salmon', 'Choco Lava Cake'],
     build: (hl) => ({
       lines: [
@@ -121,9 +121,9 @@ const SCREENS: AppScreen[] = [
       ],
     }),
   },
-  // Even Workout — Workout List (home mode)
+  // Even Workout — Workout List (main mode)
   {
-    id: 'workout-list', label: 'Workouts', app: 'EvenWorkout', mode: 'home',
+    id: 'workout-list', label: 'Workouts', app: 'EvenWorkout', mode: 'main',
     items: ['Full Body', 'Upper Body', 'Core Blast', 'Leg Day', '[History]'],
     build: (hl) => ({
       lines: [
